@@ -417,12 +417,17 @@ main > .owl {
 }
 .editor.solved {
    cursor: default;
-   border-color: var(--accent);
-   background: var(--accent-soft);
+   border-color: var(--ok);
+   background: var(--ok-soft);
+}
+.editor.solved .value.hit {
+   color: var(--ok);
 }
 .editor.revealed {
    cursor: default;
    border-style: dashed; /* a solução mostrada, não a conta do jogador */
+   border-color: var(--miss);
+   background: var(--miss-soft);
 }
 .scroll {
    flex: 1;
